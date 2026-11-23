@@ -4720,7 +4720,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-03",
-      "last_file_date": "2026-10-31",
+      "last_file_date": "2026-11-22",
       "name": "JEFFRIES FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -22570,7 +22570,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-03",
-      "last_file_date": "2026-10-31",
+      "last_file_date": "2026-11-22",
       "name": "JEFFRIES FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -39907,19 +39907,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "WASHINGTON",
+      "designated_agent_first_name": "MELISSA",
+      "designated_agent_last_name": "NISSEN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "NISSEN, MELISSA",
+      "designated_agent_phone_number": "2025446960",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "DC",
+      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
+      "designated_agent_street2": "#15180",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -88750,7 +88750,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "CORNYN VICTORY COMMITTEE",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "S2WI00268",
         "S4WI00256"
@@ -89168,7 +89168,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -92466,7 +92466,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92605,7 +92605,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92744,7 +92744,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92883,7 +92883,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93022,7 +93022,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93161,7 +93161,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93300,7 +93300,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -98126,10 +98126,10 @@
         2026
       ],
       "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "PATRICK",
-      "designated_agent_last_name": "STAUFFER",
+      "designated_agent_first_name": "TARYN",
+      "designated_agent_last_name": "VOGEL",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "STAUFFER, PATRICK",
+      "designated_agent_name": "VOGEL, TARYN",
       "designated_agent_phone_number": "2028638000",
       "designated_agent_prefix": null,
       "designated_agent_state": "DC",
@@ -273169,7 +273169,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "ASHLEY FOR IOWA",
       "candidate_ids": [],
       "city": "MARION",
       "committee_id": "C00718221",
