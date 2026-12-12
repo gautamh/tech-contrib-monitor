@@ -922,12 +922,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -3851,7 +3851,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -3869,19 +3869,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -5961,19 +5961,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -7177,19 +7177,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -10648,7 +10648,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -10870,7 +10870,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -24105,12 +24105,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -27034,7 +27034,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -27052,19 +27052,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -29144,19 +29144,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -30360,19 +30360,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -33831,7 +33831,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -34053,7 +34053,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -47288,12 +47288,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -50217,7 +50217,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -50235,19 +50235,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -52327,19 +52327,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -53543,19 +53543,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -57014,7 +57014,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -57236,7 +57236,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -70471,12 +70471,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -73400,7 +73400,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -73418,19 +73418,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -75510,19 +75510,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -76726,19 +76726,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -80197,7 +80197,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -80419,7 +80419,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -93654,12 +93654,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -96583,7 +96583,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -96601,19 +96601,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -98693,19 +98693,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -99909,19 +99909,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -103380,7 +103380,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -103602,7 +103602,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -116837,12 +116837,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -119766,7 +119766,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -119784,19 +119784,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -121876,19 +121876,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -123092,19 +123092,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -126563,7 +126563,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -126785,7 +126785,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -140020,12 +140020,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -142949,7 +142949,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -142967,19 +142967,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -145059,19 +145059,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -146275,19 +146275,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -149746,7 +149746,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -149968,7 +149968,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -163203,12 +163203,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -166132,7 +166132,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -166150,19 +166150,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -168242,19 +168242,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -169458,19 +169458,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -172929,7 +172929,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -173151,7 +173151,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -186386,12 +186386,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -189315,7 +189315,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -189333,19 +189333,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -191425,19 +191425,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -192641,19 +192641,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -196112,7 +196112,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -196334,7 +196334,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -209569,12 +209569,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -212498,7 +212498,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -212516,19 +212516,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -214608,19 +214608,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -215824,19 +215824,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -219295,7 +219295,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -219517,7 +219517,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -232752,12 +232752,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -235681,7 +235681,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -235699,19 +235699,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -237791,19 +237791,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -239007,19 +239007,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -242478,7 +242478,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -242700,7 +242700,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -255935,12 +255935,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -258864,7 +258864,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -258882,19 +258882,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -260974,19 +260974,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -262190,19 +262190,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -265661,7 +265661,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -265883,7 +265883,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -279118,12 +279118,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "ARNOLD",
-      "designated_agent_last_name": "SKRETTA",
+      "designated_agent_first_name": "IMMACULA",
+      "designated_agent_last_name": "CANN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "SKRETTA, ARNOLD",
+      "designated_agent_name": "CANN, IMMACULA DR.",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "DR.",
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -282047,7 +282047,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -282065,19 +282065,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -284157,19 +284157,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "JOSIE",
-      "designated_agent_last_name": "OLSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "OLSEN, JOSIE",
-      "designated_agent_phone_number": "2022407451",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "1030 15TH ST NW",
-      "designated_agent_street2": "BOX 404",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
-      "designated_agent_zip": "20005",
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -285373,19 +285373,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "MELISSA",
-      "designated_agent_last_name": "NISSEN",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NISSEN, MELISSA",
-      "designated_agent_phone_number": "2025446960",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "#15180",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -288844,7 +288844,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -289066,7 +289066,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -303545,7 +303545,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919758",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -316934,7 +316934,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756874",
     "recipient_city": "DEERFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2IL10068"
       ],
@@ -322080,7 +322080,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756866",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -325662,7 +325662,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919758",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -339051,7 +339051,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756874",
     "recipient_city": "DEERFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2IL10068"
       ],
@@ -344197,7 +344197,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756866",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -347779,7 +347779,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919758",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -361168,7 +361168,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756874",
     "recipient_city": "DEERFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2IL10068"
       ],
@@ -366314,7 +366314,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756866",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -369896,7 +369896,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919758",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -383285,7 +383285,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756874",
     "recipient_city": "DEERFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "BUILDING AND REVITALIZING AMERICAN DEMOCRACY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2IL10068"
       ],
@@ -388431,7 +388431,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756866",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -390964,7 +390964,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -398632,7 +398632,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -414617,7 +414617,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -422285,7 +422285,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -438270,7 +438270,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -445938,7 +445938,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -461923,7 +461923,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -469591,7 +469591,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -485576,7 +485576,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -493244,7 +493244,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -509229,7 +509229,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -516897,7 +516897,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -532882,7 +532882,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -540550,7 +540550,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -556535,7 +556535,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -564203,7 +564203,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -580188,7 +580188,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -587856,7 +587856,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -603841,7 +603841,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -611509,7 +611509,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -627494,7 +627494,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -635162,7 +635162,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -651147,7 +651147,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -658815,7 +658815,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -674800,7 +674800,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -682468,7 +682468,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -698453,7 +698453,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -706121,7 +706121,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -722106,7 +722106,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -729774,7 +729774,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -745759,7 +745759,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610149908744234",
     "recipient_city": "NEWARK",
     "recipient_committee": {
-      "affiliated_committee_name": "FIRST STATE VICTORY FUND 2026",
+      "affiliated_committee_name": "COONS LEADERSHIP FUND",
       "candidate_ids": [
         "S0DE00092"
       ],
@@ -753427,7 +753427,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
