@@ -39907,19 +39907,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "WASHINGTON",
+      "designated_agent_first_name": "MELISSA",
+      "designated_agent_last_name": "NISSEN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "NISSEN, MELISSA",
+      "designated_agent_phone_number": "2025446960",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "DC",
+      "designated_agent_street1": "600 PENNSYLVANIA AVE SE",
+      "designated_agent_street2": "#15180",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -88133,10 +88133,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -88433,19 +88433,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "MONROE",
+      "designated_agent_city": "ORMOND BEACH",
       "designated_agent_first_name": "SAL",
       "designated_agent_last_name": "PURPURA",
       "designated_agent_middle_name": null,
       "designated_agent_name": "PURPURA, SAL",
       "designated_agent_phone_number": "7046681993",
       "designated_agent_prefix": null,
-      "designated_agent_state": "NC",
-      "designated_agent_street1": "6334 PUMPERNICKEL LN",
+      "designated_agent_state": "FL",
+      "designated_agent_street1": "478 STIRLING BRIDGE DRIVE",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "28110",
+      "designated_agent_zip": "32174",
       "designation": "D",
       "designation_full": "Leadership PAC",
       "filing_frequency": "Q",
@@ -89168,7 +89168,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -91844,7 +91844,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HOGAN VICTORY FUND",
       "candidate_ids": [
         "S4MD00483"
       ],
@@ -92466,7 +92466,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92605,7 +92605,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92744,7 +92744,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "TEAM STAND FOR AMERICA",
       "candidate_ids": [
         "P40010977"
       ],
@@ -92883,7 +92883,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93022,7 +93022,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93161,7 +93161,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -93300,7 +93300,7 @@
     "candidate_prefix": null,
     "candidate_suffix": null,
     "committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2024 REPUBLICAN SENATE VICTORY",
       "candidate_ids": [
         "S2PA00661"
       ],
@@ -276937,9 +276937,9 @@
       "designated_agent_first_name": "J.",
       "designated_agent_last_name": "JENNINGS",
       "designated_agent_middle_name": "SCOTT",
-      "designated_agent_name": "JENNINGS, J. SCOTT",
+      "designated_agent_name": "JENNINGS, J. SCOTT MR.",
       "designated_agent_phone_number": "5023659917",
-      "designated_agent_prefix": null,
+      "designated_agent_prefix": "MR.",
       "designated_agent_state": "KY",
       "designated_agent_street1": "9300 SHELBYVILLE RD",
       "designated_agent_street2": "STE 1005",
