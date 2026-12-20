@@ -1,5 +1,5 @@
 import pytest
-from scripts.format_data import normalize_name, format_cluster_data, format_pac_data
+from scripts.format_data import normalize_name, normalize_employer, format_cluster_data, format_pac_data
 
 # Sample raw data for testing
 SAMPLE_INDIVIDUAL_CONTRIBUTIONS = [
@@ -62,11 +62,30 @@ SAMPLE_PAC_EXPENDITURES = [
 @pytest.mark.parametrize("input_name, expected_output", [
     ("SMITH, BRADFORD L.", "bradford smith"),
     ("Bradford L. Smith", "bradford smith"),
+    ("SMITH, BRAD", "bradford smith"),
+    ("SMITH, BRADFORD LEE", "bradford smith"),
+    ("SCOTT, JAMES KEVIN", "kevin scott"),
+    ("WALKER, JOHN KENT MR.", "kent walker"),
     ("PICHAI, SUNDAR", "pichai sundar"),
     ("Mark Elliot Zuckerberg", "elliot mark zuckerberg"),
 ])
 def test_normalize_name(input_name, expected_output):
     assert normalize_name(input_name) == expected_output
+
+@pytest.mark.parametrize("input_employer, expected_output", [
+    ("GOOGLE", "Google"),
+    ("GOOGLE LLC", "Google"),
+    ("GOOGLE, INC.", "Google"),
+    ("GOOGLE & ALPHABET", "Google"),
+    ("ALPHABET INC.", "Google"),
+    ("YOUTUBE", "Google"),
+    ("MICROSOFT CORPORATION", "Microsoft"),
+    ("MICROSOFT CORPORATOIN", "Microsoft"),
+    ("META PLATFORMS INC.", "Meta"),
+    ("TechCorp", "TechCorp"),
+])
+def test_normalize_employer(input_employer, expected_output):
+    assert normalize_employer(input_employer) == expected_output
 
 # --- Tests for format_cluster_data --- #
     
@@ -162,6 +181,64 @@ def test_format_cluster_data_ignores_single_contributor():
     # Also implicitly tested by the main test
     result = format_cluster_data(SAMPLE_INDIVIDUAL_CONTRIBUTIONS)
     assert not any(c['recipientName'] == 'Future Forward' for c in result)
+
+def test_format_cluster_data_merges_employer_variants():
+    """Executives listing GOOGLE, GOOGLE LLC, and ALPHABET INC. should group into one cluster."""
+    data = [
+        {
+            "contributor_name": "OSTERLOH, RICK", "contributor_employer": "GOOGLE", "contribution_receipt_amount": 3500,
+            "contribution_receipt_date": "2025-10-31", "committee_id": "C00532465", "pdf_url": "u1",
+            "committee": {"name": "ROUNDS FOR SENATE", "party_full": "REPUBLICAN PARTY"}
+        },
+        {
+            "contributor_name": "FITZPATRICK, JENNIFER", "contributor_employer": "GOOGLE LLC", "contribution_receipt_amount": 3500,
+            "contribution_receipt_date": "2025-11-03", "committee_id": "C00532465", "pdf_url": "u2",
+            "committee": {"name": "ROUNDS FOR SENATE", "party_full": "REPUBLICAN PARTY"}
+        },
+        {
+            "contributor_name": "WALKER, KENT", "contributor_employer": "ALPHABET INC.", "contribution_receipt_amount": 3500,
+            "contribution_receipt_date": "2025-11-05", "committee_id": "C00532465", "pdf_url": "u3",
+            "committee": {"name": "ROUNDS FOR SENATE", "party_full": "REPUBLICAN PARTY"}
+        },
+    ]
+    result = format_cluster_data(data)
+    assert len(result) == 1
+    assert result[0]["employer"] == "Google"
+    assert result[0]["donorCount"] == 3
+    assert result[0]["totalAmount"] == 10500
+
+def test_format_cluster_data_deduplicates_name_aliases():
+    """One executive filing under nickname and full name must not form a 2-donor cluster."""
+    data = [
+        {
+            "contributor_name": "SMITH, BRAD", "contributor_employer": "MICROSOFT CORPORATION", "contribution_receipt_amount": 1000,
+            "contribution_receipt_date": "2026-03-01", "committee_id": "C999", "pdf_url": "u1",
+            "committee": {"name": "SOME PAC", "party_full": "REPUBLICAN PARTY"}
+        },
+        {
+            "contributor_name": "SMITH, BRADFORD L.", "contributor_employer": "MICROSOFT", "contribution_receipt_amount": 1000,
+            "contribution_receipt_date": "2026-03-02", "committee_id": "C999", "pdf_url": "u2",
+            "committee": {"name": "SOME PAC", "party_full": "REPUBLICAN PARTY"}
+        },
+    ]
+    result = format_cluster_data(data)
+    assert result == []
+
+def test_format_cluster_data_ignores_meta_company_pac():
+    """Meta executives donating to Meta PAC (C00502906) should be excluded."""
+    data = [
+        {
+            "contributor_name": "COX, CHRIS", "contributor_employer": "META PLATFORMS", "contribution_receipt_amount": 5000,
+            "contribution_receipt_date": "2026-01-10", "committee_id": "C00502906", "pdf_url": "u1",
+            "committee": {"name": "META PLATFORMS, INC. PAC", "party_full": ""}
+        },
+        {
+            "contributor_name": "KAPLAN, JOEL", "contributor_employer": "META", "contribution_receipt_amount": 5000,
+            "contribution_receipt_date": "2026-01-12", "committee_id": "C00502906", "pdf_url": "u2",
+            "committee": {"name": "META PLATFORMS, INC. PAC", "party_full": ""}
+        },
+    ]
+    assert format_cluster_data(data) == []
 
 # --- Tests for format_pac_data --- #
 

@@ -41,18 +41,18 @@ test.describe('Main Page Features', () => {
     });
 
     test('should expand and collapse details', async ({ page }) => {
-      const detailsButton = page.getByRole('button', { name: 'Show Details' }).first();
+      const pacContainer = page.locator('#feed-container-pacs');
+      const detailsButton = pacContainer.getByRole('button', { name: 'Show Details' }).first();
       await expect(detailsButton).toBeVisible();
 
-      const detailsList = page.locator('[data-testid="details-list"]').first();
+      const detailsList = pacContainer.locator('[data-testid="details-list"]').first();
       await expect(detailsList).not.toBeVisible();
 
       await detailsButton.click();
       await expect(detailsList).toBeVisible();
       expect(await detailsList.locator('li').count()).toBeGreaterThan(0);
 
-      const summaryItem = page.locator('div', { hasText: /donated .* to/ }).first();
-      await summaryItem.getByRole('button', { name: 'Hide Details' }).click();
+      await pacContainer.getByRole('button', { name: 'Hide Details' }).first().click();
       await expect(detailsList).not.toBeVisible();
     });
   });

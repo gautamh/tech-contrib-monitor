@@ -20,13 +20,13 @@ The data pipeline is managed by a single GitHub Actions workflow defined in `.gi
 1.  **`scripts/fetch_data.py`:**
     -   **Responsibility:** Queries the live FEC API for two sets of raw data: individual contributions (Schedule A) and PAC expenditures (Schedule B).
     -   **Output:** Saves the raw, unmodified API results into two separate files: `static/data/contributions.json` and `static/data/pac_contributions.json`.
-    -   **Design:** This script is designed to be robust against API flakiness. It includes a retry mechanism with delays to handle transient network errors and timeouts.
+    -   **Design:** This script is designed to be robust against API flakiness. It includes a retry mechanism with delays to handle transient network errors and timeouts, uses FEC keyset pagination (`pagination.last_indexes`) for Schedule A and B endpoints, passes `two_year_transaction_period` cycle partitions on Schedule A queries to avoid 504 timeouts, queries employer aliases (e.g., `Alphabet`, `YouTube`, `DeepMind` for Google executives), and incrementally merges both individual and PAC records by `transaction_id`.
 
 2.  **`scripts/format_data.py`:**
     -   **Responsibility:** Takes the raw JSON files from the fetch step and transforms them into a single, clean, and structured file optimized for the frontend.
     -   **Key Logic:**
         -   **Deduplication:** Removes duplicate records from the raw API data based on `transaction_id`.
-        -   **Name Normalization:** Cleans and standardizes contributor names to group records from the same individual.
+        -   **Name & Employer Normalization:** Cleans and standardizes contributor names (including known executive aliases) and canonicalizes raw employer strings (e.g., `GOOGLE`, `GOOGLE LLC`, `ALPHABET INC.` → `Google`) so executives from the same company are grouped accurately without self-duplication.
         -   **Filtering:** Filters PAC expenditures to isolate true contributions and removes negative-value transactions (refunds).
         -   **Clustering:** Groups individual contributions to detect "executive clusters" using a chaining logic where each contribution must be within 30 days of the previous one.
     -   **Output:** A single `static/data/formatted_contributions.json` file.
@@ -44,6 +44,8 @@ Several key decisions and bug fixes shaped the final implementation:
     -   **`$0` Summaries:** The summarization logic was initially producing `$0` totals. Debugging revealed that the raw FEC data contained negative values for refunds. The fix was to filter out these negative values in `format_data.py`.
     -   **Duplicate Entries:** The UI was showing what appeared to be duplicate summarized entries. This was traced back to duplicate records in the raw FEC API response. The fix was to add a `drop_duplicates()` step in `format_data.py`.
     -   **Styling & CSS:** The party-color styling initially failed to appear due to a misunderstanding of how the Tailwind CSS CDN works. Dynamic class generation (`text-{color}-600`) is not supported. This was fixed first by attempting a `class:` directive, and then definitively by using inline `style="color: ..."` attributes with `!important` to ensure the style was applied.
+    -   **FEC Keyset Pagination & 504 Timeouts:** FEC Schedule A and B endpoints ignore numeric `page` parameters and require keyset pagination via `pagination.last_indexes`. Previously, `fetch_data.py` re-fetched page 1 repeatedly, truncating PAC history to 100 records per PAC and inflating CI runtime. Switching to `last_indexes`, adding `two_year_transaction_period` to Schedule A queries, and incrementally merging `pac_contributions.json` resolved both issues.
+    -   **Split & False-Positive Executive Clusters:** Grouping by raw `contributor_employer` strings split multi-executive clusters across variants like `GOOGLE` and `GOOGLE LLC` (hiding 3+ executive clusters after Summer 2025). Adding `normalize_employer`, canonical executive name aliases, and fixing the stale Meta PAC ID (`C00502906`) restored missing 2025–2026 clusters and removed single-executive alias duplicates.
 
 ## Future Improvements
 

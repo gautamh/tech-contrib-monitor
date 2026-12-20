@@ -53,18 +53,50 @@ class PacDonation:
 
 COMPANY_PACS = {
     "Google": "C00428623",
-    "Meta": "C00786883",
+    "Meta": "C00502906",
     "Microsoft": "C00227546"
 }
 
+# Maps normalized name variants of tracked executives to a single canonical key
+# so that one person filing under nickname/full/middle name isn't counted twice.
+NAME_ALIASES = {
+    "brad smith": "bradford smith",
+    "brad lee smith": "bradford smith",
+    "bradford lee smith": "bradford smith",
+    "bradley smith": "bradford smith",
+    "james kevin scott": "kevin scott",
+    "john kent walker": "kent walker",
+    "kent kent walker": "kent walker",
+    "jonathan palmer": "jon palmer",
+    "jonathan mark palmer": "jon palmer",
+    "dean jeffrey": "dean jeff",
+    "and dean heidi hooper jeff": "dean jeff",
+    "david michael wehner": "david wehner",
+    "fitzpatrick jen": "fitzpatrick jennifer",
+}
+
 # --- Helper Functions ---
+
+def normalize_employer(employer: str) -> str:
+    """Canonicalizes raw FEC employer strings into a standard company name."""
+    if not isinstance(employer, str):
+        return ""
+    lower = employer.lower()
+    if any(token in lower for token in ("google", "alphabet", "youtube", "deepmind")):
+        return "Google"
+    if "microsoft" in lower:
+        return "Microsoft"
+    if any(token in lower for token in ("meta", "facebook")):
+        return "Meta"
+    return employer.strip()
 
 def normalize_name(name: str) -> str:
     """Creates a canonical representation of a name to handle minor variations.
     
     This function lowercases, removes punctuation, and sorts the name parts to ensure
     that names like "Smith, John L." and "John Smith" are treated as identical.
-    It also removes common suffixes and single-letter initials.
+    It also removes common suffixes and single-letter initials, and resolves
+    known executive name aliases.
     """
     if not isinstance(name, str):
         return ""
@@ -77,7 +109,8 @@ def normalize_name(name: str) -> str:
     # Fallback for names that are only initials or suffixes (e.g., "L.")
     if not cleaned_parts:
         cleaned_parts = [p for p in parts if p not in suffixes_to_remove]
-    return ' '.join(sorted(cleaned_parts))
+    normalized = ' '.join(sorted(cleaned_parts))
+    return NAME_ALIASES.get(normalized, normalized)
 
 # --- Formatting Functions ---
 
@@ -89,13 +122,13 @@ def format_cluster_data(raw_individual_data: List[dict]) -> List[dict]:
     df = pd.DataFrame(raw_individual_data)
     df['contribution_receipt_date'] = pd.to_datetime(df['contribution_receipt_date'])
     df['normalized_name'] = df['contributor_name'].apply(normalize_name)
+    df['normalized_employer'] = df['contributor_employer'].apply(normalize_employer)
 
     clusters = []
     # A cluster is defined as multiple executives from the same company donating to the same committee.
-    for (committee_id, employer), group in df.groupby(['committee_id', 'contributor_employer']):
+    for (committee_id, employer), group in df.groupby(['committee_id', 'normalized_employer']):
         # Exclude clusters where the recipient is the company's own PAC.
-        employer_key = next((key for key in COMPANY_PACS if key.lower() in employer.lower()), None)
-        if employer_key and committee_id == COMPANY_PACS[employer_key]:
+        if employer in COMPANY_PACS and committee_id == COMPANY_PACS[employer]:
             continue
         
         # A cluster must have at least 2 unique donors.
