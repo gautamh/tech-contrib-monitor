@@ -366,7 +366,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916328142",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -10010,12 +10010,12 @@
         2026
       ],
       "designated_agent_city": "HARTFORD",
-      "designated_agent_first_name": "IMMACULA",
-      "designated_agent_last_name": "CANN",
+      "designated_agent_first_name": "ARNOLD",
+      "designated_agent_last_name": "SKRETTA",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "CANN, IMMACULA DR.",
+      "designated_agent_name": "SKRETTA, ARNOLD",
       "designated_agent_phone_number": "8605601775",
-      "designated_agent_prefix": "DR.",
+      "designated_agent_prefix": null,
       "designated_agent_state": "CT",
       "designated_agent_street1": "750 MAIN STREET",
       "designated_agent_street2": "SUITE 1108-3",
@@ -10922,19 +10922,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "GAMBRILLS",
-      "designated_agent_first_name": "CHRISTOPHER",
-      "designated_agent_last_name": "PARANA",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "PARANA, CHRISTOPHER",
-      "designated_agent_phone_number": "7032500496",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "MD",
-      "designated_agent_street1": "912 SAINT MICHAEL DR",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "21054",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -12528,7 +12528,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-01",
-      "last_file_date": "2026-12-27",
+      "last_file_date": "2026-12-29",
       "name": "MELISSA BEAN FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -12939,7 +12939,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759964",
     "recipient_city": "AUSTIN",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "JON BONCK VICTORY FUND",
       "candidate_ids": [
         "H6TX02244"
       ],
@@ -12957,19 +12957,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "AUSTIN",
+      "designated_agent_first_name": "NANCY",
+      "designated_agent_last_name": "RENNAKER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "RENNAKER, NANCY",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "TX",
+      "designated_agent_street1": "7415 SW PKWY #134",
+      "designated_agent_street2": "BLDG 6, STE 500",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "78735",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -19736,7 +19736,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759955",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
+      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -19958,7 +19958,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899759954",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
+      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -25330,7 +25330,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919758",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -30232,7 +30232,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890919751",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "2026 GOP SENATE VICTORY",
+      "affiliated_committee_name": "ASHLEY MOODY VICTORY FUND",
       "candidate_ids": [
         "S6FL00640"
       ],
@@ -30250,19 +30250,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": "TAMPA",
-      "designated_agent_first_name": "JANNA",
-      "designated_agent_last_name": "RUTLAND",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "RUTLAND, JANNA",
-      "designated_agent_phone_number": "7046681993",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "FL",
-      "designated_agent_street1": "301 W. PLATT ST",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASST TREASURER",
-      "designated_agent_zip": "33606",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -30272,7 +30272,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-30",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "MOODY FOR FLORIDA",
       "organization_type": null,
       "organization_type_full": null,
@@ -32830,7 +32830,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202604179863168095",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -33092,7 +33092,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202604179863168094",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -34506,9 +34506,9 @@
       ],
       "designated_agent_city": null,
       "designated_agent_first_name": null,
-      "designated_agent_last_name": "NONE",
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NONE,",
+      "designated_agent_name": null,
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": null,
@@ -37797,7 +37797,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202602189834756875",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -45949,7 +45949,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -54066,7 +54066,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202609179904297016",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -63336,7 +63336,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607179890875485",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "2026 GOP SENATE VICTORY",
+      "affiliated_committee_name": "ASHLEY MOODY VICTORY FUND",
       "candidate_ids": [
         "S6FL00640"
       ],
@@ -63354,19 +63354,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": "TAMPA",
-      "designated_agent_first_name": "JANNA",
-      "designated_agent_last_name": "RUTLAND",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "RUTLAND, JANNA",
-      "designated_agent_phone_number": "7046681993",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "FL",
-      "designated_agent_street1": "301 W. PLATT ST",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASST TREASURER",
-      "designated_agent_zip": "33606",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -63376,7 +63376,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-30",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "MOODY FOR FLORIDA",
       "organization_type": null,
       "organization_type_full": null,
@@ -63579,7 +63579,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607179890875485",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "2026 GOP SENATE VICTORY",
+      "affiliated_committee_name": "ASHLEY MOODY VICTORY FUND",
       "candidate_ids": [
         "S6FL00640"
       ],
@@ -63597,19 +63597,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": "TAMPA",
-      "designated_agent_first_name": "JANNA",
-      "designated_agent_last_name": "RUTLAND",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "RUTLAND, JANNA",
-      "designated_agent_phone_number": "7046681993",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "FL",
-      "designated_agent_street1": "301 W. PLATT ST",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASST TREASURER",
-      "designated_agent_zip": "33606",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -63619,7 +63619,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-30",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "MOODY FOR FLORIDA",
       "organization_type": null,
       "organization_type_full": null,
@@ -72313,7 +72313,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890999862",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -72584,7 +72584,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209890999862",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -80214,7 +80214,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202606199870840470",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -82714,7 +82714,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202606199870840466",
     "recipient_city": "SACRAMENTO",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6CA05195"
       ],
@@ -83179,7 +83179,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202606199870840466",
     "recipient_city": "FAIRFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "ALL IN CT",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8CT04172"
       ],
@@ -83225,15 +83225,15 @@
         2026
       ],
       "designated_agent_city": "FAIRFIELD",
-      "designated_agent_first_name": "JENNIFER",
-      "designated_agent_last_name": "MAY",
+      "designated_agent_first_name": "FRANCESCA",
+      "designated_agent_last_name": "CAPODILUPO",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "MAY, JENNIFER",
-      "designated_agent_phone_number": "2025051657",
+      "designated_agent_name": "CAPODILUPO, FRANCESCA",
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "CT",
-      "designated_agent_street1": "857 POST RD #312",
-      "designated_agent_street2": null,
+      "designated_agent_street1": "857 POST RD",
+      "designated_agent_street2": "#312",
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "06824",
@@ -87594,7 +87594,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202605209870074269",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -99926,7 +99926,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -103069,7 +103069,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202603209853678908",
     "recipient_city": "LOUISVILLE",
     "recipient_committee": {
-      "affiliated_committee_name": "MCGARVEY VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2KY03206"
       ],
@@ -108430,19 +108430,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "GAMBRILLS",
-      "designated_agent_first_name": "CHRISTOPHER",
-      "designated_agent_last_name": "PARANA",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "PARANA, CHRISTOPHER",
-      "designated_agent_phone_number": "7032500496",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "MD",
-      "designated_agent_street1": "912 SAINT MICHAEL DR",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "21054",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -121968,7 +121968,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309794807279",
     "recipient_city": "COLLINGSWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "DONALD NORCROSS VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H4NJ01084"
       ],
@@ -141806,7 +141806,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -147929,7 +147929,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509199790182756",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -149534,7 +149534,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509199790182754",
     "recipient_city": "ST. CLAIR SHORES",
     "recipient_committee": {
-      "affiliated_committee_name": "JOHN JAMES FOR MICHIGAN",
+      "affiliated_committee_name": "PROTECT THE HOUSE 2024",
       "candidate_ids": [
         "H2MI10150"
       ],
@@ -152297,7 +152297,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202508209789700004",
     "recipient_city": "FAIRFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "ALL IN CT",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8CT04172"
       ],
@@ -152343,15 +152343,15 @@
         2026
       ],
       "designated_agent_city": "FAIRFIELD",
-      "designated_agent_first_name": "JENNIFER",
-      "designated_agent_last_name": "MAY",
+      "designated_agent_first_name": "FRANCESCA",
+      "designated_agent_last_name": "CAPODILUPO",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "MAY, JENNIFER",
-      "designated_agent_phone_number": "2025051657",
+      "designated_agent_name": "CAPODILUPO, FRANCESCA",
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "CT",
-      "designated_agent_street1": "857 POST RD #312",
-      "designated_agent_street2": null,
+      "designated_agent_street1": "857 POST RD",
+      "designated_agent_street2": "#312",
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "06824",
@@ -155383,7 +155383,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202507189763627327",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -160473,7 +160473,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202507189763627319",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
+      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -161187,7 +161187,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202507189763627318",
     "recipient_city": "ST. CLAIR SHORES",
     "recipient_committee": {
-      "affiliated_committee_name": "JOHN JAMES FOR MICHIGAN",
+      "affiliated_committee_name": "PROTECT THE HOUSE 2024",
       "candidate_ids": [
         "H2MI10150"
       ],
@@ -163647,7 +163647,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202507189763627315",
     "recipient_city": "SACRAMENTO",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6CA05195"
       ],
@@ -167176,7 +167176,7 @@
       "designated_agent_last_name": "PARKER",
       "designated_agent_middle_name": null,
       "designated_agent_name": "PARKER, BRITTANY",
-      "designated_agent_phone_number": null,
+      "designated_agent_phone_number": "3082203211",
       "designated_agent_prefix": null,
       "designated_agent_state": "NE",
       "designated_agent_street1": "PO BOX 2452",
@@ -173593,7 +173593,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761432301",
     "recipient_city": "EAGAN",
     "recipient_committee": {
-      "affiliated_committee_name": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H6MN02131"
       ],
@@ -180088,7 +180088,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246563",
     "recipient_city": "BIRMINGHAM",
     "recipient_committee": {
-      "affiliated_committee_name": "STEVENS VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8MI11254"
       ],
@@ -182864,7 +182864,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246559",
     "recipient_city": "EAGAN",
     "recipient_committee": {
-      "affiliated_committee_name": "MINNESOTA SECOND DISTRICT VICTORY COMMITTEE",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H6MN02131"
       ],
@@ -186107,7 +186107,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246554",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "ADVANCE THE MAJORITY VICTORY COMMITTEE",
+      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -190269,7 +190269,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246548",
     "recipient_city": "ST. CLAIR SHORES",
     "recipient_committee": {
-      "affiliated_committee_name": "JOHN JAMES FOR MICHIGAN",
+      "affiliated_committee_name": "PROTECT THE HOUSE 2024",
       "candidate_ids": [
         "H2MI10150"
       ],
@@ -194133,7 +194133,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246542",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -198212,7 +198212,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246537",
     "recipient_city": "FAIRFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "ALL IN CT",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8CT04172"
       ],
@@ -198258,15 +198258,15 @@
         2026
       ],
       "designated_agent_city": "FAIRFIELD",
-      "designated_agent_first_name": "JENNIFER",
-      "designated_agent_last_name": "MAY",
+      "designated_agent_first_name": "FRANCESCA",
+      "designated_agent_last_name": "CAPODILUPO",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "MAY, JENNIFER",
-      "designated_agent_phone_number": "2025051657",
+      "designated_agent_name": "CAPODILUPO, FRANCESCA",
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "CT",
-      "designated_agent_street1": "857 POST RD #312",
-      "designated_agent_street2": null,
+      "designated_agent_street1": "857 POST RD",
+      "designated_agent_street2": "#312",
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "06824",
@@ -198687,7 +198687,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246536",
     "recipient_city": "BIRMINGHAM",
     "recipient_committee": {
-      "affiliated_committee_name": "STEVENS VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8MI11254"
       ],
@@ -202789,7 +202789,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504199756246530",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -208258,10 +208258,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -210458,8 +210458,8 @@
       "is_active": true,
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
-      "last_f1_date": "2026-08-28",
-      "last_file_date": "2026-12-18",
+      "last_f1_date": "2026-12-29",
+      "last_file_date": "2026-12-29",
       "name": "MIKE KENNEDY FOR UTAH",
       "organization_type": null,
       "organization_type_full": null,
@@ -218207,7 +218207,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189699172701",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -218684,7 +218684,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189699172700",
     "recipient_city": "BETHANY",
     "recipient_committee": {
-      "affiliated_committee_name": "CORNYN VICTORY COMMITTEE",
+      "affiliated_committee_name": "2021 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H0OK05114",
         "S4OK00232"
@@ -221738,7 +221738,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189699172696",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -223366,7 +223366,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189699172694",
     "recipient_city": "LAS VEGAS",
     "recipient_committee": {
-      "affiliated_committee_name": "DINA TITUS VICTORY FUND",
+      "affiliated_committee_name": "BLUE TO THE FUTURE 2024",
       "candidate_ids": [
         "H8NV03036"
       ],
@@ -230377,10 +230377,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -231788,7 +231788,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202408209666660091",
     "recipient_city": "PHOENIX",
     "recipient_committee": {
-      "affiliated_committee_name": "NEWDEM FUND FOR THE FUTURE",
+      "affiliated_committee_name": "DEMOCRACY DEFENDERS",
       "candidate_ids": [
         "H8AZ09040"
       ],
@@ -236914,17 +236914,17 @@
         2026
       ],
       "designated_agent_city": "ATHENS",
-      "designated_agent_first_name": "MICHAEL",
-      "designated_agent_last_name": "GOODE",
+      "designated_agent_first_name": "PAUL",
+      "designated_agent_last_name": "KILGORE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "GOODE, MICHAEL",
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "KILGORE, PAUL",
+      "designated_agent_phone_number": "7065347780",
       "designated_agent_prefix": null,
       "designated_agent_state": "GA",
-      "designated_agent_street1": "824 S MILLEDGE AVE",
-      "designated_agent_street2": "STE 101",
+      "designated_agent_street1": "824 S MILLEDGE AVE STE 101",
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "30605",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -240679,7 +240679,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -246572,7 +246572,7 @@
       "designated_agent_street1": "499 S. CAPITOL STREET, SW",
       "designated_agent_street2": "SUITE 422",
       "designated_agent_suffix": null,
-      "designated_agent_title": "CO-TREASURER",
+      "designated_agent_title": "TREASURER",
       "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -247277,7 +247277,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202406209649380166",
     "recipient_city": "PHOENIX",
     "recipient_committee": {
-      "affiliated_committee_name": "NEWDEM FUND FOR THE FUTURE",
+      "affiliated_committee_name": "DEMOCRACY DEFENDERS",
       "candidate_ids": [
         "H8AZ09040"
       ],
@@ -249610,7 +249610,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202406209649380163",
     "recipient_city": "ALEXANDRIA",
     "recipient_committee": {
-      "affiliated_committee_name": "ONE VIRGINIA FUND",
+      "affiliated_committee_name": "BENNET WARNER VICTORY",
       "candidate_ids": [
         "S6VA00093"
       ],
@@ -249655,19 +249655,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "WASHINGTON",
-      "designated_agent_first_name": "RYAN",
-      "designated_agent_last_name": "FLEMING",
+      "designated_agent_city": "ALEXANDRIA",
+      "designated_agent_first_name": "KATHERINE",
+      "designated_agent_last_name": "BUCHANAN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "FLEMING, RYAN",
-      "designated_agent_phone_number": "2025520221",
+      "designated_agent_name": "BUCHANAN, KATHERINE",
+      "designated_agent_phone_number": "2024234742",
       "designated_agent_prefix": null,
-      "designated_agent_state": "DC",
-      "designated_agent_street1": "611 PENNSYLVANIA AVE SE",
-      "designated_agent_street2": "NUM 143",
+      "designated_agent_state": "VA",
+      "designated_agent_street1": "1751 POTOMAC GREENS DR",
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "20003",
+      "designated_agent_title": "TREASURER",
+      "designated_agent_zip": "22314",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -263434,7 +263434,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202404199633558118",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "2A DEFENSE FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -276110,7 +276110,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202402209619869696",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "2A DEFENSE FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -285352,9 +285352,9 @@
       ],
       "designated_agent_city": null,
       "designated_agent_first_name": null,
-      "designated_agent_last_name": "NONE",
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "NONE,",
+      "designated_agent_name": null,
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": null,
@@ -289744,7 +289744,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319608114027",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -302864,7 +302864,7 @@
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "TX",
-      "designated_agent_street1": "4611 MONTROSE BLVD STE A210",
+      "designated_agent_street1": "4203 MONTROSE BLVD., STE 490",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
@@ -308700,7 +308700,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598765105",
     "recipient_city": "LILBURN",
     "recipient_committee": {
-      "affiliated_committee_name": "KEEP GA06 BLUE",
+      "affiliated_committee_name": "NADLER VICTORY FUND",
       "candidate_ids": [
         "H8GA06393"
       ],
@@ -309153,7 +309153,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598765104",
     "recipient_city": "BETHANY",
     "recipient_committee": {
-      "affiliated_committee_name": "CORNYN VICTORY COMMITTEE",
+      "affiliated_committee_name": "2021 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H0OK05114",
         "S4OK00232"
@@ -309394,7 +309394,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202310209598765104",
     "recipient_city": "BETHANY",
     "recipient_committee": {
-      "affiliated_committee_name": "CORNYN VICTORY COMMITTEE",
+      "affiliated_committee_name": "2021 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H0OK05114",
         "S4OK00232"
@@ -311781,7 +311781,7 @@
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "TX",
-      "designated_agent_street1": "4611 MONTROSE BLVD STE A210",
+      "designated_agent_street1": "4203 MONTROSE BLVD., STE 490",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
       "designated_agent_title": null,
@@ -314858,19 +314858,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "ALEXANDRIA",
+      "designated_agent_first_name": "TAYLOR",
+      "designated_agent_last_name": "MOOSE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "MOOSE, TAYLOR",
+      "designated_agent_phone_number": "7035497705",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "VA",
+      "designated_agent_street1": "228 S. WASHINGTON ST.",
+      "designated_agent_street2": "STE. 115",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "22314",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -315083,19 +315083,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "ALEXANDRIA",
+      "designated_agent_first_name": "TAYLOR",
+      "designated_agent_last_name": "MOOSE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "MOOSE, TAYLOR",
+      "designated_agent_phone_number": "7035497705",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "VA",
+      "designated_agent_street1": "228 S. WASHINGTON ST.",
+      "designated_agent_street2": "STE. 115",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "22314",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -317864,7 +317864,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596687582",
     "recipient_city": "BRENTWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2023 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H2TN06030",
         "S8TN00337"
@@ -320823,7 +320823,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202308189596687578",
     "recipient_city": "BETHANY",
     "recipient_committee": {
-      "affiliated_committee_name": "CORNYN VICTORY COMMITTEE",
+      "affiliated_committee_name": "2021 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H0OK05114",
         "S4OK00232"
@@ -324637,19 +324637,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "ALEXANDRIA",
+      "designated_agent_first_name": "TAYLOR",
+      "designated_agent_last_name": "MOOSE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "MOOSE, TAYLOR",
+      "designated_agent_phone_number": "7035497705",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "VA",
+      "designated_agent_street1": "228 S. WASHINGTON ST.",
+      "designated_agent_street2": "STE. 115",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "22314",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -326230,7 +326230,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202307209583927891",
     "recipient_city": "VIRGINIA BEACH",
     "recipient_committee": {
-      "affiliated_committee_name": "AMERICAN BATTLEGROUND FUND",
+      "affiliated_committee_name": "2A DEFENSE FUND",
       "candidate_ids": [
         "H2VA02064"
       ],
@@ -326504,7 +326504,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -331228,7 +331228,7 @@
       "designated_agent_street1": "499 S. CAPITOL STREET, SW",
       "designated_agent_street2": "SUITE 422",
       "designated_agent_suffix": null,
-      "designated_agent_title": "CO-TREASURER",
+      "designated_agent_title": "TREASURER",
       "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -333592,7 +333592,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202306209582316605",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -339457,7 +339457,7 @@
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "DC",
-      "designated_agent_street1": "611 PENNSYLVANIA AVE SE",
+      "designated_agent_street1": "611 PENNSYLVANIA AVE. SE",
       "designated_agent_street2": "#143",
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
@@ -341749,7 +341749,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202304209581217509",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -342971,10 +342971,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -354375,7 +354375,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202510209791686723",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "2026 GOP SENATE VICTORY",
+      "affiliated_committee_name": "ASHLEY MOODY VICTORY FUND",
       "candidate_ids": [
         "S6FL00640"
       ],
@@ -354393,19 +354393,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": "TAMPA",
-      "designated_agent_first_name": "JANNA",
-      "designated_agent_last_name": "RUTLAND",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "RUTLAND, JANNA",
-      "designated_agent_phone_number": "7046681993",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "FL",
-      "designated_agent_street1": "301 W. PLATT ST",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASST TREASURER",
-      "designated_agent_zip": "33606",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -354415,7 +354415,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-30",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "MOODY FOR FLORIDA",
       "organization_type": null,
       "organization_type_full": null,
@@ -357238,7 +357238,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202510209791686719",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -358934,7 +358934,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509159790060456",
     "recipient_city": "DALLAS",
     "recipient_committee": {
-      "affiliated_committee_name": "CROCKETT SYKES VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2TX30178"
       ],
@@ -359147,7 +359147,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509159790060456",
     "recipient_city": "DALLAS",
     "recipient_committee": {
-      "affiliated_committee_name": "CROCKETT SYKES VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2TX30178"
       ],
@@ -363303,19 +363303,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "GAMBRILLS",
-      "designated_agent_first_name": "CHRISTOPHER",
-      "designated_agent_last_name": "PARANA",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "PARANA, CHRISTOPHER",
-      "designated_agent_phone_number": "7032500496",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "MD",
-      "designated_agent_street1": "912 SAINT MICHAEL DR",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "21054",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -367661,7 +367661,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504189756219246",
     "recipient_city": "DALLAS",
     "recipient_committee": {
-      "affiliated_committee_name": "CROCKETT SYKES VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2TX30178"
       ],
@@ -367874,7 +367874,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504189756219246",
     "recipient_city": "DALLAS",
     "recipient_committee": {
-      "affiliated_committee_name": "CROCKETT SYKES VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2TX30178"
       ],
@@ -369214,7 +369214,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202504189756219244",
     "recipient_city": "CASPER",
     "recipient_committee": {
-      "affiliated_committee_name": "BARRASSO HUSTED MOODY FUND",
+      "affiliated_committee_name": "WHIP VICTORY FUND",
       "candidate_ids": [
         "S6WY00068"
       ],
@@ -374106,7 +374106,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202501149740169466",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -380043,19 +380043,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "PROVIDENCE",
+      "designated_agent_first_name": "BRENDAN",
+      "designated_agent_last_name": "GALVIN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "GALVIN, BRENDAN",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
+      "designated_agent_state": "RI",
+      "designated_agent_street1": "ONE PARK ROW, 5TH FLOOR",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ACCOUNTANT",
+      "designated_agent_zip": "02903",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -389043,7 +389043,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202404199633534109",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -389312,10 +389312,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -391150,19 +391150,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "PROVIDENCE",
+      "designated_agent_first_name": "BRENDAN",
+      "designated_agent_last_name": "GALVIN",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "GALVIN, BRENDAN",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
+      "designated_agent_state": "RI",
+      "designated_agent_street1": "ONE PARK ROW, 5TH FLOOR",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ACCOUNTANT",
+      "designated_agent_zip": "02903",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -396116,7 +396116,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401309600699319",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -405836,7 +405836,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202307209583914523",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -414629,7 +414629,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202606189870718922",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -419630,7 +419630,7 @@
       "designated_agent_street1": "310 FIRST STREET SE",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "CONTROLLER",
+      "designated_agent_title": "CFO",
       "designated_agent_zip": "20003",
       "designation": "U",
       "designation_full": "Unauthorized",
@@ -423728,7 +423728,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202604209863242171",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -433881,7 +433881,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202603209853647372",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -435040,7 +435040,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202603209853647372",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -437044,7 +437044,7 @@
       "designated_agent_street1": "310 FIRST STREET SE",
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "CONTROLLER",
+      "designated_agent_title": "CFO",
       "designated_agent_zip": "20003",
       "designation": "U",
       "designation_full": "Unauthorized",
@@ -439805,7 +439805,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601289794294046",
     "recipient_city": "FAIRFIELD",
     "recipient_committee": {
-      "affiliated_committee_name": "ALL IN CT",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8CT04172"
       ],
@@ -439851,15 +439851,15 @@
         2026
       ],
       "designated_agent_city": "FAIRFIELD",
-      "designated_agent_first_name": "JENNIFER",
-      "designated_agent_last_name": "MAY",
+      "designated_agent_first_name": "FRANCESCA",
+      "designated_agent_last_name": "CAPODILUPO",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "MAY, JENNIFER",
-      "designated_agent_phone_number": "2025051657",
+      "designated_agent_name": "CAPODILUPO, FRANCESCA",
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
       "designated_agent_state": "CT",
-      "designated_agent_street1": "857 POST RD #312",
-      "designated_agent_street2": null,
+      "designated_agent_street1": "857 POST RD",
+      "designated_agent_street2": "#312",
       "designated_agent_suffix": null,
       "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "06824",
@@ -450734,7 +450734,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601289794294054",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "2026 GOP SENATE VICTORY",
+      "affiliated_committee_name": "ASHLEY MOODY VICTORY FUND",
       "candidate_ids": [
         "S6FL00640"
       ],
@@ -450752,19 +450752,19 @@
       "cycles_has_financial": [
         2026
       ],
-      "designated_agent_city": "TAMPA",
-      "designated_agent_first_name": "JANNA",
-      "designated_agent_last_name": "RUTLAND",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "RUTLAND, JANNA",
-      "designated_agent_phone_number": "7046681993",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "FL",
-      "designated_agent_street1": "301 W. PLATT ST",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASST TREASURER",
-      "designated_agent_zip": "33606",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -450774,7 +450774,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2026-10-30",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "MOODY FOR FLORIDA",
       "organization_type": null,
       "organization_type_full": null,
@@ -458838,7 +458838,7 @@
       "designated_agent_last_name": "PARKER",
       "designated_agent_middle_name": null,
       "designated_agent_name": "PARKER, BRITTANY",
-      "designated_agent_phone_number": null,
+      "designated_agent_phone_number": "3082203211",
       "designated_agent_prefix": null,
       "designated_agent_state": "NE",
       "designated_agent_street1": "PO BOX 2452",
@@ -474376,7 +474376,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601149793996360",
     "recipient_city": "PATERSON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEMOCRACY SUMMER 2026",
+      "affiliated_committee_name": "JEFFRIES BATTLEGROUND PROTECTION FUND",
       "candidate_ids": [
         "H4NJ09194"
       ],
@@ -479943,7 +479943,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202601149793996364",
     "recipient_city": "GAITHERSBURG",
     "recipient_committee": {
-      "affiliated_committee_name": "BLUE WAVE CALIFORNIA VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H2CA39078"
       ],
@@ -489314,7 +489314,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509209790287125",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -489585,7 +489585,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202509209790287124",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -499176,7 +499176,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202508209789756586",
     "recipient_city": "TAMPA",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6FL11126"
       ],
@@ -503004,7 +503004,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -505042,7 +505042,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202508209789756022",
     "recipient_city": "WASHINGTON",
     "recipient_committee": {
-      "affiliated_committee_name": "DEFEND DEMOCRACY NOW PAC",
+      "affiliated_committee_name": "DAVIDS NEW DEMS FUND",
       "candidate_ids": [],
       "city": "WASHINGTON",
       "committee_id": "C00409730",
@@ -510738,7 +510738,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761539927",
     "recipient_city": "EL PASO",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MESSAGING FOR THE MAJORITY",
       "candidate_ids": [
         "H8TX16109"
       ],
@@ -511245,7 +511245,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761539927",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -511543,7 +511543,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761539926",
     "recipient_city": "CRANSTON",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "HICKENLOOPER REED VICTORY FUND",
       "candidate_ids": [
         "H0RI02071",
         "S6RI00163"
@@ -512093,7 +512093,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761539926",
     "recipient_city": "COLUMBUS",
     "recipient_committee": {
-      "affiliated_committee_name": "DEMOCRATIC LEADERSHIP 2022",
+      "affiliated_committee_name": "DEMOCRATIC FUTURE LEADERSHIP FUND",
       "candidate_ids": [
         "H2OH11169"
       ],
@@ -516527,7 +516527,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202505209761539920",
     "recipient_city": "BIRMINGHAM",
     "recipient_committee": {
-      "affiliated_committee_name": "STEVENS VICTORY FUND",
+      "affiliated_committee_name": "NONE",
       "candidate_ids": [
         "H8MI11254"
       ],
@@ -527143,19 +527143,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "SOUTHPORT",
+      "designated_agent_first_name": "KEVIN",
+      "designated_agent_last_name": "BROGHAMER",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
+      "designated_agent_name": "BROGHAMER, KEVIN",
       "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "IN",
+      "designated_agent_street1": "1701 E EDGEWOOD AVE",
+      "designated_agent_street2": "PO BOX 17182",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "46227",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -529453,7 +529453,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -529656,7 +529656,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202501289747989607",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -542232,7 +542232,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -542951,7 +542951,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059720618682",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -546282,7 +546282,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059720618677",
     "recipient_city": "ISSAQUAH",
     "recipient_committee": {
-      "affiliated_committee_name": "SWING LEFT",
+      "affiliated_committee_name": "STAND UP FOR DEMOCRACY JFA",
       "candidate_ids": [
         "H8WA08189"
       ],
@@ -562277,7 +562277,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202412059720618685",
     "recipient_city": "BRENTWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2023 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H2TN06030",
         "S8TN00337"
@@ -581816,8 +581816,8 @@
       "is_active": true,
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
-      "last_f1_date": "2026-08-28",
-      "last_file_date": "2026-12-18",
+      "last_f1_date": "2026-12-29",
+      "last_file_date": "2026-12-29",
       "name": "MIKE KENNEDY FOR UTAH",
       "organization_type": null,
       "organization_type_full": null,
@@ -583089,7 +583089,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202410189698671902",
     "recipient_city": "ISSAQUAH",
     "recipient_committee": {
-      "affiliated_committee_name": "SWING LEFT",
+      "affiliated_committee_name": "STAND UP FOR DEMOCRACY JFA",
       "candidate_ids": [
         "H8WA08189"
       ],
@@ -595145,17 +595145,17 @@
         2026
       ],
       "designated_agent_city": "ATHENS",
-      "designated_agent_first_name": "MICHAEL",
-      "designated_agent_last_name": "GOODE",
+      "designated_agent_first_name": "PAUL",
+      "designated_agent_last_name": "KILGORE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "GOODE, MICHAEL",
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "KILGORE, PAUL",
+      "designated_agent_phone_number": "7065347780",
       "designated_agent_prefix": null,
       "designated_agent_state": "GA",
-      "designated_agent_street1": "824 S MILLEDGE AVE",
-      "designated_agent_street2": "STE 101",
+      "designated_agent_street1": "824 S MILLEDGE AVE STE 101",
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "30605",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -620362,7 +620362,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202407199661293784",
     "recipient_city": "ATLANTA",
     "recipient_committee": {
-      "affiliated_committee_name": "KEEP GA06 BLUE",
+      "affiliated_committee_name": "NADLER VICTORY FUND",
       "candidate_ids": [
         "H8GA06393"
       ],
@@ -636365,7 +636365,7 @@
       "designated_agent_street1": "499 S. CAPITOL STREET, SW",
       "designated_agent_street2": "SUITE 422",
       "designated_agent_suffix": null,
-      "designated_agent_title": "CO-TREASURER",
+      "designated_agent_title": "TREASURER",
       "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -641894,7 +641894,7 @@
       "last_cycle_has_activity": 2026,
       "last_cycle_has_financial": 2026,
       "last_f1_date": "2025-12-02",
-      "last_file_date": "2026-12-03",
+      "last_file_date": "2026-12-29",
       "name": "JOE MORELLE FOR CONGRESS",
       "organization_type": null,
       "organization_type_full": null,
@@ -642403,10 +642403,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -658912,7 +658912,7 @@
       "designated_agent_street1": "499 S. CAPITOL STREET, SW",
       "designated_agent_street2": "SUITE 422",
       "designated_agent_suffix": null,
-      "designated_agent_title": "CO-TREASURER",
+      "designated_agent_title": "TREASURER",
       "designated_agent_zip": "20003",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -667230,7 +667230,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600815294",
     "recipient_city": "RIDGEWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "NJ DEMS VICTORY FUND",
+      "affiliated_committee_name": "DEMOCRATIC LEADERS 2024",
       "candidate_ids": [
         "H6NJ05171"
       ],
@@ -668242,7 +668242,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600815293",
     "recipient_city": "TAKOMA PARK",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "RASKIN VICTORY FUND",
       "candidate_ids": [
         "H6MD08457"
       ],
@@ -669827,7 +669827,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600815290",
     "recipient_city": "LILBURN",
     "recipient_committee": {
-      "affiliated_committee_name": "KEEP GA06 BLUE",
+      "affiliated_committee_name": "NADLER VICTORY FUND",
       "candidate_ids": [
         "H8GA06393"
       ],
@@ -671897,7 +671897,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202401319600815288",
     "recipient_city": "ISSAQUAH",
     "recipient_committee": {
-      "affiliated_committee_name": "SWING LEFT",
+      "affiliated_committee_name": "STAND UP FOR DEMOCRACY JFA",
       "candidate_ids": [
         "H8WA08189"
       ],
@@ -703980,17 +703980,17 @@
         2026
       ],
       "designated_agent_city": "ATHENS",
-      "designated_agent_first_name": "MICHAEL",
-      "designated_agent_last_name": "GOODE",
+      "designated_agent_first_name": "PAUL",
+      "designated_agent_last_name": "KILGORE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "GOODE, MICHAEL",
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "KILGORE, PAUL",
+      "designated_agent_phone_number": "7065347780",
       "designated_agent_prefix": null,
       "designated_agent_state": "GA",
-      "designated_agent_street1": "824 S MILLEDGE AVE",
-      "designated_agent_street2": "STE 101",
+      "designated_agent_street1": "824 S MILLEDGE AVE STE 101",
+      "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
       "designated_agent_zip": "30605",
       "designation": "P",
       "designation_full": "Principal campaign committee",
@@ -729913,19 +729913,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": null,
-      "designated_agent_first_name": null,
-      "designated_agent_last_name": null,
+      "designated_agent_city": "ALEXANDRIA",
+      "designated_agent_first_name": "TAYLOR",
+      "designated_agent_last_name": "MOOSE",
       "designated_agent_middle_name": null,
-      "designated_agent_name": null,
-      "designated_agent_phone_number": null,
+      "designated_agent_name": "MOOSE, TAYLOR",
+      "designated_agent_phone_number": "7035497705",
       "designated_agent_prefix": null,
-      "designated_agent_state": null,
-      "designated_agent_street1": null,
-      "designated_agent_street2": null,
+      "designated_agent_state": "VA",
+      "designated_agent_street1": "228 S. WASHINGTON ST.",
+      "designated_agent_street2": "STE. 115",
       "designated_agent_suffix": null,
-      "designated_agent_title": null,
-      "designated_agent_zip": null,
+      "designated_agent_title": "ASSISTANT TREASURER",
+      "designated_agent_zip": "22314",
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
@@ -742652,7 +742652,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202305209581609117",
     "recipient_city": "BRENTWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2023 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H2TN06030",
         "S8TN00337"
@@ -742932,7 +742932,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202305209581609116",
     "recipient_city": "BRENTWOOD",
     "recipient_committee": {
-      "affiliated_committee_name": "2024 THUNE REPUBLICAN SENATE VICTORY",
+      "affiliated_committee_name": "2023 SENATORS CLASSIC COMMITTEE",
       "candidate_ids": [
         "H2TN06030",
         "S8TN00337"
@@ -744325,10 +744325,10 @@
         2026
       ],
       "designated_agent_city": "SIOUX FALLS",
-      "designated_agent_first_name": "NICOLE TREASURER",
+      "designated_agent_first_name": "NICOLE DEP TREASURER",
       "designated_agent_last_name": "WEYERS",
       "designated_agent_middle_name": null,
-      "designated_agent_name": "WEYERS, NICOLE TREASURER",
+      "designated_agent_name": "WEYERS, NICOLE DEP TREASURER",
       "designated_agent_phone_number": "6053237811",
       "designated_agent_prefix": null,
       "designated_agent_state": "SD",
@@ -755736,7 +755736,7 @@
     "pdf_url": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916252831",
     "recipient_city": "SACRAMENTO",
     "recipient_committee": {
-      "affiliated_committee_name": "NONE",
+      "affiliated_committee_name": "MORE DEMOCRATIC DISTRICTS",
       "candidate_ids": [
         "H6CA05195"
       ],
@@ -759295,19 +759295,19 @@
         2024,
         2026
       ],
-      "designated_agent_city": "GAMBRILLS",
-      "designated_agent_first_name": "CHRISTOPHER",
-      "designated_agent_last_name": "PARANA",
+      "designated_agent_city": null,
+      "designated_agent_first_name": null,
+      "designated_agent_last_name": null,
       "designated_agent_middle_name": null,
-      "designated_agent_name": "PARANA, CHRISTOPHER",
-      "designated_agent_phone_number": "7032500496",
+      "designated_agent_name": null,
+      "designated_agent_phone_number": null,
       "designated_agent_prefix": null,
-      "designated_agent_state": "MD",
-      "designated_agent_street1": "912 SAINT MICHAEL DR",
+      "designated_agent_state": null,
+      "designated_agent_street1": null,
       "designated_agent_street2": null,
       "designated_agent_suffix": null,
-      "designated_agent_title": "ASSISTANT TREASURER",
-      "designated_agent_zip": "21054",
+      "designated_agent_title": null,
+      "designated_agent_zip": null,
       "designation": "P",
       "designation_full": "Principal campaign committee",
       "filing_frequency": "Q",
